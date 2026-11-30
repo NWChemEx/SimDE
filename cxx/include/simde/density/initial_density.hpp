@@ -25,7 +25,7 @@ namespace simde {
 DECLARE_PROPERTY_TYPE(InitialDensity);
 
 PROPERTY_TYPE_INPUTS(InitialDensity) {
-    using hamiltonian_type = const type::hamiltonian&;
+    using hamiltonian_type = const type::electronic_hamiltonian&;
     return pluginplay::declare_input().template add_field<hamiltonian_type>(
       "Hamiltonian");
 }

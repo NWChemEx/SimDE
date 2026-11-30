@@ -22,8 +22,8 @@ from chemist.braket import BraKet
 from chemist.qm_operator import (
     CoreHamiltonian,
     Coulomb,
+    ElectronicHamiltonian,
     Fock,
-    Hamiltonian,
     Identity,
     Kinetic,
 )
@@ -99,7 +99,9 @@ class TestBraKetRoundTrip(unittest.TestCase):
         self._round_trip(simde.ERI4(), self.aos2, self.v_ee, self.aos2)
 
     def test_scf_energy(self):
-        self._round_trip(simde.ESCF_CMOs(), self.psi, Hamiltonian(), self.psi)
+        psi = self.psi
+        H = ElectronicHamiltonian()
+        self._round_trip(simde.ESCF_CMOs(), psi, H, psi)
 
     def test_erased_operator_property_type(self):
         """aos_op_base_aos is the entry point the AO integral drivers use.

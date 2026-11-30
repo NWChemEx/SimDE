@@ -25,7 +25,7 @@ DECLARE_TEMPLATED_PROPERTY_TYPE(InitialGuess, ResultType);
 
 template<typename ResultType>
 TEMPLATED_PROPERTY_TYPE_INPUTS(InitialGuess, ResultType) {
-    using hamiltonian_type = const type::hamiltonian&;
+    using hamiltonian_type = const type::electronic_hamiltonian&;
     using aos_type         = const type::aos&;
     return pluginplay::declare_input()
       .template add_field<hamiltonian_type>("Hamiltonian")

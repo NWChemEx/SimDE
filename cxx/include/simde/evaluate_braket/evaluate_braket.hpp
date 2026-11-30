@@ -60,7 +60,7 @@ using ERI3 = EBK(type::aos, type::v_ee_type, type::aos_squared);
 using ERI4 = EBK(type::aos_squared, type::v_ee_type, type::aos_squared);
 
 template<typename OrbitalType>
-using ESCF = EBK(type::determinant<OrbitalType>, type::hamiltonian,
+using ESCF = EBK(type::determinant<OrbitalType>, type::electronic_hamiltonian,
                  type::determinant<OrbitalType>);
 #undef EBK
 
