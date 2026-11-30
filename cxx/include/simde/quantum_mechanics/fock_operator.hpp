@@ -25,7 +25,7 @@ DECLARE_TEMPLATED_PROPERTY_TYPE(FockOperator, DensityType);
 
 template<typename DensityType>
 TEMPLATED_PROPERTY_TYPE_INPUTS(FockOperator, DensityType) {
-    using hamiltonian_type = const type::hamiltonian&;
+    using hamiltonian_type = const type::electronic_hamiltonian&;
     return pluginplay::declare_input()
       .add_field<hamiltonian_type>("Hamiltonian")
       .template add_field<DensityType>("Density");
