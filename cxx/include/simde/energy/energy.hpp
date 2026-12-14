@@ -22,5 +22,6 @@
 #pragma once
 
 #include <simde/energy/ao_energy.hpp>
+#include <simde/energy/correlated_energy.hpp>
 #include <simde/energy/electrostatic_energy.hpp>
 #include <simde/energy/total_energy.hpp>

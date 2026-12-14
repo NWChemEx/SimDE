@@ -104,6 +104,9 @@ using aos_squared = std::pair<aos, aos>;
 /// Typedef of the class used to represent transformed AOs
 using mos = chemist::wavefunction::MOs;
 
+/// Typedef of the class used to represent a product of MO spaces
+using mos_squared = std::pair<mos, mos>;
+
 /// Typedef of the class used to represent the space spanned by the canonical
 /// molecular orbitals
 using cmos = chemist::wavefunction::CMOs;
@@ -114,6 +117,14 @@ using determinant = chemist::wavefunction::Determinant<OrbitalType>;
 
 /// Typedef of the class for the (restricted) canonical SCF wavefunction
 using rscf_wf = determinant<cmos>;
+
+/// Typedef of the class for a determinant in the occupation number
+/// representation
+using occupation_string = chemist::wavefunction::OccupationString;
+
+/// Typedef of the class for the space spanned by a set of determinants, e.g.,
+/// the many-electron basis of a CI calculation
+using determinant_space = chemist::wavefunction::DeterminantSpace;
 
 /// Import the operator types
 using namespace chemist::qm_operator::types;

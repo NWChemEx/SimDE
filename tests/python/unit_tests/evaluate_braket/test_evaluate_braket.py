@@ -112,3 +112,24 @@ class TestESCF_CMOs(BaseTestPropertyType):
         self.pt = simde.ESCF_CMOs()
         self.input_labels = ["BraKet"]
         self.result_labels = ["tensor representation"]
+
+
+class Testmos_op_base_mos(BaseTestPropertyType):
+    def setUp(self):
+        self.pt = simde.mos_op_base_mos()
+        self.input_labels = ["BraKet"]
+        self.result_labels = ["tensor representation"]
+
+
+class TestMOERI4(BaseTestPropertyType):
+    def setUp(self):
+        self.pt = simde.MOERI4()
+        self.input_labels = ["BraKet"]
+        self.result_labels = ["tensor representation"]
+
+
+class Testci_hamiltonian(BaseTestPropertyType):
+    def setUp(self):
+        self.pt = simde.ci_hamiltonian()
+        self.input_labels = ["BraKet"]
+        self.result_labels = ["tensor representation"]
