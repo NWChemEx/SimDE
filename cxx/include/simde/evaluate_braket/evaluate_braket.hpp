@@ -66,12 +66,6 @@ using MOERI4 = EBK(type::mos_squared, type::v_ee_type, type::mos_squared);
 template<typename OrbitalType>
 using ESCF = EBK(type::determinant<OrbitalType>, type::electronic_hamiltonian,
                  type::determinant<OrbitalType>);
-
-// The electronic Hamiltonian in a space of determinants, e.g., the CI
-// Hamiltonian
-using ci_hamiltonian = EBK(type::determinant_space,
-                           type::electronic_hamiltonian,
-                           type::determinant_space);
 #undef EBK
 
 } // namespace simde

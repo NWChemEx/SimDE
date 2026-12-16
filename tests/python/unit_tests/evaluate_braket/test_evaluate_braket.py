@@ -126,10 +126,3 @@ class TestMOERI4(BaseTestPropertyType):
         self.pt = simde.MOERI4()
         self.input_labels = ["BraKet"]
         self.result_labels = ["tensor representation"]
-
-
-class Testci_hamiltonian(BaseTestPropertyType):
-    def setUp(self):
-        self.pt = simde.ci_hamiltonian()
-        self.input_labels = ["BraKet"]
-        self.result_labels = ["tensor representation"]

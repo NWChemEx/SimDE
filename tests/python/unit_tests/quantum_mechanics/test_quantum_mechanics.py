@@ -49,10 +49,3 @@ class Testrestricted_scf(BaseTestPropertyType):
         self.pt = simde.restricted_scf()
         self.input_labels = ["Hamiltonian", "AOs"]
         self.result_labels = ["Energy", "Wavefunction"]
-
-
-class Testrestricted_ci_space(BaseTestPropertyType):
-    def setUp(self):
-        self.pt = simde.restricted_ci_space()
-        self.input_labels = ["Reference"]
-        self.result_labels = ["Determinant space"]

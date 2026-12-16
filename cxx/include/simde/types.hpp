@@ -118,14 +118,6 @@ using determinant = chemist::wavefunction::Determinant<OrbitalType>;
 /// Typedef of the class for the (restricted) canonical SCF wavefunction
 using rscf_wf = determinant<cmos>;
 
-/// Typedef of the class for a determinant in the occupation number
-/// representation
-using occupation_string = chemist::wavefunction::OccupationString;
-
-/// Typedef of the class for the space spanned by a set of determinants, e.g.,
-/// the many-electron basis of a CI calculation
-using determinant_space = chemist::wavefunction::DeterminantSpace;
-
 /// Import the operator types
 using namespace chemist::qm_operator::types;
 

@@ -49,7 +49,5 @@ inline void export_evaluate_braket(python_module_reference m) {
 
     using ESCF_CMOs = ESCF<type::cmos>;
     EXPORT_PROPERTY_TYPE(ESCF_CMOs, m);
-
-    EXPORT_PROPERTY_TYPE(ci_hamiltonian, m);
 }
 } // namespace simde

@@ -27,14 +27,7 @@ from chemist.qm_operator import (
     Identity,
     Kinetic,
 )
-from chemist.wavefunction import (
-    AOs,
-    CMOs,
-    DeterminantCMOs,
-    DeterminantSpace,
-    MOs,
-    OccupationString,
-)
+from chemist.wavefunction import AOs, CMOs, DeterminantCMOs, MOs
 from tensorwrapper import Tensor
 
 
@@ -110,16 +103,6 @@ class TestBraKetRoundTrip(unittest.TestCase):
         mos = MOs(self.aos, transform)
         mos2 = (mos, mos)
         self._round_trip(simde.MOERI4(), mos2, self.v_ee, mos2)
-
-    def test_ci_hamiltonian(self):
-        transform = Tensor(np.array([[1.0, 1.0], [1.0, -1.0]]))
-        strings = [
-            OccupationString(2, [0], [0]),
-            OccupationString(2, [1], [1]),
-        ]
-        space = DeterminantSpace(MOs(self.aos, transform), strings)
-        H = ElectronicHamiltonian()
-        self._round_trip(simde.ci_hamiltonian(), space, H, space)
 
     def test_scf_energy(self):
         psi = self.psi

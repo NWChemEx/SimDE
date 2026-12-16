@@ -24,7 +24,7 @@ using namespace simde;
 
 using types2test =
   std::tuple<aos_t_e_aos, aos_v_en_aos, aos_rho_e_aos<type::cmos>, ERI2, ERI3,
-             ERI4, mos_op_base_mos, MOERI4, ESCF<type::cmos>, ci_hamiltonian>;
+             ERI4, mos_op_base_mos, MOERI4, ESCF<type::cmos>>;
 
 TEMPLATE_LIST_TEST_CASE("EvaluateBraKet", "", types2test) {
     using pt = TestType;
