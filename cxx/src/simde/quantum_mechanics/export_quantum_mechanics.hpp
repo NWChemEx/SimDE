@@ -34,5 +34,7 @@ inline void export_quantum_mechanics(python_module_reference m) {
 
     using UpdateRSCFGuess = UpdateGuess<type::rscf_wf>;
     EXPORT_PROPERTY_TYPE(UpdateRSCFGuess, m);
+
+    EXPORT_PROPERTY_TYPE(restricted_scf, m);
 }
 } // namespace simde

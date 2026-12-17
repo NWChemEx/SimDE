@@ -44,6 +44,9 @@ inline void export_evaluate_braket(python_module_reference m) {
     EXPORT_PROPERTY_TYPE(ERI3, m);
     EXPORT_PROPERTY_TYPE(ERI4, m);
 
+    EXPORT_PROPERTY_TYPE(mos_op_base_mos, m);
+    EXPORT_PROPERTY_TYPE(MOERI4, m);
+
     using ESCF_CMOs = ESCF<type::cmos>;
     EXPORT_PROPERTY_TYPE(ESCF_CMOs, m);
 }

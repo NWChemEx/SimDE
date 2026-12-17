@@ -59,6 +59,10 @@ using ERI2 = EBK(type::aos, type::v_ee_type, type::aos);
 using ERI3 = EBK(type::aos, type::v_ee_type, type::aos_squared);
 using ERI4 = EBK(type::aos_squared, type::v_ee_type, type::aos_squared);
 
+// Integrals in the MOs
+using mos_op_base_mos = EBK(type::mos, type::op_base_type, type::mos);
+using MOERI4 = EBK(type::mos_squared, type::v_ee_type, type::mos_squared);
+
 template<typename OrbitalType>
 using ESCF = EBK(type::determinant<OrbitalType>, type::electronic_hamiltonian,
                  type::determinant<OrbitalType>);

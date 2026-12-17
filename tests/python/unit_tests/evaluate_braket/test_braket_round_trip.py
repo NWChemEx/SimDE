@@ -27,7 +27,7 @@ from chemist.qm_operator import (
     Identity,
     Kinetic,
 )
-from chemist.wavefunction import AOs, CMOs, DeterminantCMOs
+from chemist.wavefunction import AOs, CMOs, DeterminantCMOs, MOs
 from tensorwrapper import Tensor
 
 
@@ -97,6 +97,12 @@ class TestBraKetRoundTrip(unittest.TestCase):
         self._round_trip(simde.ERI2(), self.aos, self.v_ee, self.aos)
         self._round_trip(simde.ERI3(), self.aos, self.v_ee, self.aos2)
         self._round_trip(simde.ERI4(), self.aos2, self.v_ee, self.aos2)
+
+    def test_mo_electron_repulsion_integrals(self):
+        transform = Tensor(np.array([[1.0, 1.0], [1.0, -1.0]]))
+        mos = MOs(self.aos, transform)
+        mos2 = (mos, mos)
+        self._round_trip(simde.MOERI4(), mos2, self.v_ee, mos2)
 
     def test_scf_energy(self):
         psi = self.psi

@@ -104,6 +104,9 @@ using aos_squared = std::pair<aos, aos>;
 /// Typedef of the class used to represent transformed AOs
 using mos = chemist::wavefunction::MOs;
 
+/// Typedef of the class used to represent a product of MO spaces
+using mos_squared = std::pair<mos, mos>;
+
 /// Typedef of the class used to represent the space spanned by the canonical
 /// molecular orbitals
 using cmos = chemist::wavefunction::CMOs;

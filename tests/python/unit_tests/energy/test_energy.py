@@ -28,3 +28,10 @@ class TestAOEnergy(BaseTestPropertyType):
         self.pt = simde.AOEnergy()
         self.input_labels = ["Chemical System", "AOs"]
         self.result_labels = ["Energy"]
+
+
+class Testrestricted_correlated_energy(BaseTestPropertyType):
+    def setUp(self):
+        self.pt = simde.restricted_correlated_energy()
+        self.input_labels = ["Hamiltonian", "Reference"]
+        self.result_labels = ["Energy"]

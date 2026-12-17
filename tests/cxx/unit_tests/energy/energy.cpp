@@ -27,6 +27,11 @@ TEST_CASE("AOEnergy") {
     test_property_type<AOEnergy>({"AOs", "Chemical System"}, {"Energy"});
 }
 
+TEST_CASE("CorrelatedEnergy<rscf_wf>") {
+    test_property_type<restricted_correlated_energy>(
+      {"Hamiltonian", "Reference"}, {"Energy"});
+}
+
 TEST_CASE("ElectrostaticEnergy<charges, charges>") {
     test_property_type<charge_charge_interaction>({"Objects", "Potential"},
                                                   {"Energy"});

@@ -42,3 +42,10 @@ class TestUpdateRSCFGuess(BaseTestPropertyType):
         self.pt = simde.UpdateRSCFGuess()
         self.input_labels = ["New Fock Operator", "Old guess"]
         self.result_labels = ["New guess"]
+
+
+class Testrestricted_scf(BaseTestPropertyType):
+    def setUp(self):
+        self.pt = simde.restricted_scf()
+        self.input_labels = ["Hamiltonian", "AOs"]
+        self.result_labels = ["Energy", "Wavefunction"]
